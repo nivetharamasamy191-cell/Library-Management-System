@@ -11,6 +11,6 @@ A C program to manage library books using structures.
 - Return Book
 
 ## Team Members
-1. Your Name
-2. Second Student Name
-3. Third Student Name
+1. Your Name Nivetha R
+2. Second Student Name Nivashree R
+3. Third Student Name Praveena S
